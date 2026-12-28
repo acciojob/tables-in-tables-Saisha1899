@@ -1,2 +1,27 @@
 
 /* Your CSS Code here. */
+table {
+  width: 100%;
+  border-collapse: separate;
+}
+
+.main-table {
+  height: 450px;
+}
+
+.inner-table td {
+  text-align: center;
+}
+
+.list-cell ul {
+  display: table;
+  margin: 15px auto;
+  text-align: center;
+  padding-left: 40px;
+}
+
+.black-cell {
+  background-color: black;
+  color: white;
+  text-align: center;
+}
